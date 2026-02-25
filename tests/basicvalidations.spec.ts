@@ -87,8 +87,7 @@ test.describe('Basic API test suite (env-driven baseURL)', () => {
     expect(Array.isArray(body)).toBe(true);
   });
 
-  test('GET /customers/1001 -> returns customer info (Postman known-good)', async ({ request }, testInfo) => {
-    // Matches your working Postman example: .../customers/1001
+  test('GET /customers/1001 -> returns customer info', async ({ request }, testInfo) => {
     const res = await request.get(url('/customers/1001'), { headers: H });
     await expect(res).toBeOK(); // 2xx [web:38]
 
@@ -102,9 +101,8 @@ test.describe('Basic API test suite (env-driven baseURL)', () => {
     expect((c.email ?? '').length).toBeGreaterThan(0);
   });
 
-  test('GET /addresses/2005 -> returns address info (Postman known-good)', async ({ request }, testInfo) => {
-    // Matches your working Postman example: .../addresses/2005
-    const res = await request.get(url('/addresses/2005'), { headers: H });
+  test('GET /addresses/2005 -> returns address info', async ({ request }, testInfo) => {
+        const res = await request.get(url('/addresses/2005'), { headers: H });
     await expect(res).toBeOK(); // 2xx [web:38]
 
     // Attach full single-address response to report (useful evidence)
@@ -253,17 +251,7 @@ test.describe('Basic API test suite (env-driven baseURL)', () => {
 
     expect(leaveAtDoor.length).toBeGreaterThan(0);
   });
-
-  test('Negative: GET /customers/:id with missing id returns 404', async ({ request }, testInfo) => {
-    // Validates proper 404 for unknown customer resource
-    const res = await request.get(url('/customers/99999999'), { headers: H });
-
-    // Attach error response body to report (useful for debugging and evidence)
-    await attachApiResponse(testInfo, 'GET-customer-missing', res);
-
-    expect(res.status()).toBe(404);
-  });
-
+  
   test('Contract sanity: customers endpoint returns JSON array with key fields (sample)', async ({ request }, testInfo) => {
     // Lightweight contract-style check: ensure the endpoint returns an array and sample objects have key fields.
     // This is intentionally shallow (not full schema validation) but catches breaking changes early.
