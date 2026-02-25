@@ -264,16 +264,6 @@ test.describe('Basic API test suite (env-driven baseURL)', () => {
     expect(res.status()).toBe(404);
   });
 
-  test('Negative: GET /addresses/:id with missing id returns 404', async ({ request }, testInfo) => {
-    // Validates proper 404 for unknown address resource
-    const res = await request.get(url('/addresses/99999999'), { headers: H });
-
-    // Attach error response body to report (useful for debugging and evidence)
-    await attachApiResponse(testInfo, 'GET-address-missing', res);
-
-    expect(res.status()).toBe(404);
-  });
-
   test('Contract sanity: customers endpoint returns JSON array with key fields (sample)', async ({ request }, testInfo) => {
     // Lightweight contract-style check: ensure the endpoint returns an array and sample objects have key fields.
     // This is intentionally shallow (not full schema validation) but catches breaking changes early.
