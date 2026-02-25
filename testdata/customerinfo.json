@@ -1,0 +1,712 @@
+{
+  "addresses": [
+    {
+      "id": 2001,
+      "addressId": "addr_2001",
+      "customerId": "cus_1001",
+      "label": "Home",
+      "isDefault": true,
+      "recipientName": "Asha Khan",
+      "phone": "+1-416-555-1001",
+      "updatedAt": "2026-02-23T20:45:00-05:00",
+      "address": {
+        "line1": "100 King St W",
+        "line2": "Unit 1208",
+        "city": "Toronto",
+        "provinceOrState": "ON",
+        "postalOrZip": "M5X 1A9",
+        "country": "CA"
+      },
+      "deliveryPreferences": {
+        "timeWindow": {
+          "start": "2026-02-26T18:00:00-05:00",
+          "end": "2026-02-26T21:00:00-05:00"
+        },
+        "notes": "Buzz 0812. Leave at door if no answer.",
+        "petsPresent": true,
+        "petNotes": "Small dog may bark.",
+        "callOnArrival": true,
+        "dropoffType": "leave_at_door",
+        "signatureRequired": false,
+        "accessInstructions": "Use south entrance; concierge can help."
+      }
+    },
+    {
+      "id": 2002,
+      "addressId": "addr_2002",
+      "customerId": "cus_1001",
+      "label": "Work",
+      "isDefault": false,
+      "recipientName": "Asha Khan",
+      "phone": "+1-416-555-1001",
+      "updatedAt": "2026-02-23T20:45:00-05:00",
+      "address": {
+        "line1": "200 Bay St",
+        "line2": "Floor 15",
+        "city": "Toronto",
+        "provinceOrState": "ON",
+        "postalOrZip": "M5J 2J2",
+        "country": "CA"
+      },
+      "deliveryPreferences": {
+        "timeWindow": {
+          "start": "2026-02-27T09:00:00-05:00",
+          "end": "2026-02-27T17:00:00-05:00"
+        },
+        "notes": "Deliver to reception.",
+        "petsPresent": false,
+        "callOnArrival": false,
+        "dropoffType": "reception",
+        "signatureRequired": true,
+        "accessInstructions": "Visitor check-in required."
+      }
+    },
+    {
+      "id": 2003,
+      "addressId": "addr_2003",
+      "customerId": "cus_1002",
+      "label": "Home",
+      "isDefault": true,
+      "recipientName": "Noah Patel",
+      "phone": "+1-416-555-1002",
+      "updatedAt": "2026-02-23T20:45:00-05:00",
+      "address": {
+        "line1": "15 Bloor St E",
+        "line2": "Apt 504",
+        "city": "Toronto",
+        "provinceOrState": "ON",
+        "postalOrZip": "M4W 1A9",
+        "country": "CA"
+      },
+      "deliveryPreferences": {
+        "timeWindow": {
+          "start": "2026-02-26T19:00:00-05:00",
+          "end": "2026-02-26T22:00:00-05:00"
+        },
+        "notes": "Text before arriving.",
+        "petsPresent": false,
+        "callOnArrival": false,
+        "dropoffType": "leave_at_door",
+        "signatureRequired": false,
+        "accessInstructions": "Use intercom: 504."
+      }
+    },
+    {
+      "id": 2004,
+      "addressId": "addr_2004",
+      "customerId": "cus_1002",
+      "label": "Parents",
+      "isDefault": false,
+      "recipientName": "Ravi Patel",
+      "phone": "+1-416-555-2222",
+      "updatedAt": "2026-02-23T20:45:00-05:00",
+      "address": {
+        "line1": "88 Eglinton Ave W",
+        "line2": "",
+        "city": "Toronto",
+        "provinceOrState": "ON",
+        "postalOrZip": "M4R 2H9",
+        "country": "CA"
+      },
+      "deliveryPreferences": {
+        "timeWindow": {
+          "start": "2026-02-28T10:00:00-05:00",
+          "end": "2026-02-28T14:00:00-05:00"
+        },
+        "notes": "Ring bell twice.",
+        "petsPresent": true,
+        "petNotes": "Cat in the house.",
+        "callOnArrival": true,
+        "dropoffType": "hand_to_recipient",
+        "signatureRequired": false,
+        "accessInstructions": "Front porch; driveway parking."
+      }
+    },
+    {
+      "id": 2005,
+      "addressId": "addr_2005",
+      "customerId": "cus_1003",
+      "label": "Home",
+      "isDefault": true,
+      "recipientName": "Mia Chen",
+      "phone": "+1-416-555-1003",
+      "updatedAt": "2026-02-23T20:45:00-05:00",
+      "address": {
+        "line1": "350 Queens Quay W",
+        "line2": "Suite 2103",
+        "city": "Toronto",
+        "provinceOrState": "ON",
+        "postalOrZip": "M5V 3S3",
+        "country": "CA"
+      },
+      "deliveryPreferences": {
+        "timeWindow": {
+          "start": "2026-02-27T18:30:00-05:00",
+          "end": "2026-02-27T20:30:00-05:00"
+        },
+        "notes": "Leave with concierge if needed.",
+        "petsPresent": false,
+        "callOnArrival": true,
+        "dropoffType": "concierge",
+        "signatureRequired": false,
+        "accessInstructions": "Concierge desk in lobby."
+      }
+    },
+    {
+      "id": 2006,
+      "addressId": "addr_2006",
+      "customerId": "cus_1003",
+      "label": "Office",
+      "isDefault": false,
+      "recipientName": "Mia Chen",
+      "phone": "+1-416-555-1003",
+      "updatedAt": "2026-02-23T20:45:00-05:00",
+      "address": {
+        "line1": "1 Yonge St",
+        "line2": "Floor 9",
+        "city": "Toronto",
+        "provinceOrState": "ON",
+        "postalOrZip": "M5E 1E5",
+        "country": "CA"
+      },
+      "deliveryPreferences": {
+        "timeWindow": {
+          "start": "2026-02-28T09:00:00-05:00",
+          "end": "2026-02-28T12:00:00-05:00"
+        },
+        "notes": "Deliver to mailroom.",
+        "petsPresent": false,
+        "callOnArrival": false,
+        "dropoffType": "mailroom",
+        "signatureRequired": true,
+        "accessInstructions": "Security desk will direct you."
+      }
+    },
+    {
+      "id": 2007,
+      "addressId": "addr_2007",
+      "customerId": "cus_1004",
+      "label": "Home",
+      "isDefault": true,
+      "recipientName": "Ethan Singh",
+      "phone": "+1-416-555-1004",
+      "updatedAt": "2026-02-23T20:45:00-05:00",
+      "address": {
+        "line1": "25 The Esplanade",
+        "line2": "Unit 702",
+        "city": "Toronto",
+        "provinceOrState": "ON",
+        "postalOrZip": "M5E 1W5",
+        "country": "CA"
+      },
+      "deliveryPreferences": {
+        "timeWindow": {
+          "start": "2026-02-26T17:00:00-05:00",
+          "end": "2026-02-26T19:00:00-05:00"
+        },
+        "notes": "Call when downstairs.",
+        "petsPresent": false,
+        "callOnArrival": true,
+        "dropoffType": "hand_to_recipient",
+        "signatureRequired": false,
+        "accessInstructions": "Use intercom: 702."
+      }
+    },
+    {
+      "id": 2008,
+      "addressId": "addr_2008",
+      "customerId": "cus_1004",
+      "label": "Friend",
+      "isDefault": false,
+      "recipientName": "Priya Singh",
+      "phone": "+1-416-555-3333",
+      "updatedAt": "2026-02-23T20:45:00-05:00",
+      "address": {
+        "line1": "500 Dundas St W",
+        "line2": "Apt 3B",
+        "city": "Toronto",
+        "provinceOrState": "ON",
+        "postalOrZip": "M5T 2W4",
+        "country": "CA"
+      },
+      "deliveryPreferences": {
+        "timeWindow": {
+          "start": "2026-02-27T12:00:00-05:00",
+          "end": "2026-02-27T15:00:00-05:00"
+        },
+        "notes": "Do not leave unattended.",
+        "petsPresent": true,
+        "petNotes": "Large dog in yard.",
+        "callOnArrival": true,
+        "dropoffType": "hand_to_recipient",
+        "signatureRequired": true,
+        "accessInstructions": "Back entrance only."
+      }
+    },
+    {
+      "id": 2009,
+      "addressId": "addr_2009",
+      "customerId": "cus_1005",
+      "label": "Home",
+      "isDefault": true,
+      "recipientName": "Sophia Brown",
+      "phone": "+1-416-555-1005",
+      "updatedAt": "2026-02-23T20:45:00-05:00",
+      "address": {
+        "line1": "60 Harbour St",
+        "line2": "Unit 909",
+        "city": "Toronto",
+        "provinceOrState": "ON",
+        "postalOrZip": "M5J 1B7",
+        "country": "CA"
+      },
+      "deliveryPreferences": {
+        "timeWindow": {
+          "start": "2026-02-26T20:00:00-05:00",
+          "end": "2026-02-26T22:00:00-05:00"
+        },
+        "notes": "Leave with concierge.",
+        "petsPresent": false,
+        "callOnArrival": false,
+        "dropoffType": "concierge",
+        "signatureRequired": false,
+        "accessInstructions": "Concierge until 11pm."
+      }
+    },
+    {
+      "id": 2010,
+      "addressId": "addr_2010",
+      "customerId": "cus_1005",
+      "label": "Cottage",
+      "isDefault": false,
+      "recipientName": "Sophia Brown",
+      "phone": "+1-416-555-1005",
+      "updatedAt": "2026-02-23T20:45:00-05:00",
+      "address": {
+        "line1": "10 Lakeview Rd",
+        "line2": "",
+        "city": "Barrie",
+        "provinceOrState": "ON",
+        "postalOrZip": "L4N 0A1",
+        "country": "CA"
+      },
+      "deliveryPreferences": {
+        "timeWindow": {
+          "start": "2026-02-29T10:00:00-05:00",
+          "end": "2026-02-29T14:00:00-05:00"
+        },
+        "notes": "Leave in covered box by door.",
+        "petsPresent": false,
+        "callOnArrival": true,
+        "dropoffType": "leave_at_door",
+        "signatureRequired": false,
+        "accessInstructions": "Long driveway; gate code 2468."
+      }
+    },
+    {
+      "id": 2011,
+      "addressId": "addr_2011",
+      "customerId": "cus_1006",
+      "label": "Home",
+      "isDefault": true,
+      "recipientName": "Liam Garcia",
+      "phone": "+1-416-555-1006",
+      "updatedAt": "2026-02-23T20:45:00-05:00",
+      "address": {
+        "line1": "90 Adelaide St W",
+        "line2": "Unit 1605",
+        "city": "Toronto",
+        "provinceOrState": "ON",
+        "postalOrZip": "M5H 3V9",
+        "country": "CA"
+      },
+      "deliveryPreferences": {
+        "timeWindow": {
+          "start": "2026-02-26T18:00:00-05:00",
+          "end": "2026-02-26T20:00:00-05:00"
+        },
+        "notes": "Please knock softly.",
+        "petsPresent": true,
+        "petNotes": "Bird inside; avoid loud noises.",
+        "callOnArrival": false,
+        "dropoffType": "leave_at_door",
+        "signatureRequired": false,
+        "accessInstructions": "Use intercom: 1605."
+      }
+    },
+    {
+      "id": 2012,
+      "addressId": "addr_2012",
+      "customerId": "cus_1006",
+      "label": "Work",
+      "isDefault": false,
+      "recipientName": "Liam Garcia",
+      "phone": "+1-416-555-1006",
+      "updatedAt": "2026-02-23T20:45:00-05:00",
+      "address": {
+        "line1": "250 Front St W",
+        "line2": "Suite 400",
+        "city": "Toronto",
+        "provinceOrState": "ON",
+        "postalOrZip": "M5V 3G5",
+        "country": "CA"
+      },
+      "deliveryPreferences": {
+        "timeWindow": {
+          "start": "2026-02-27T10:00:00-05:00",
+          "end": "2026-02-27T16:00:00-05:00"
+        },
+        "notes": "Deliver to reception; weekdays only.",
+        "petsPresent": false,
+        "callOnArrival": false,
+        "dropoffType": "reception",
+        "signatureRequired": true,
+        "accessInstructions": "Check-in at lobby security."
+      }
+    },
+    {
+      "id": 2013,
+      "addressId": "addr_2013",
+      "customerId": "cus_1007",
+      "label": "Home",
+      "isDefault": true,
+      "recipientName": "Olivia Wilson",
+      "phone": "+1-416-555-1007",
+      "updatedAt": "2026-02-23T20:45:00-05:00",
+      "address": {
+        "line1": "77 Gerrard St W",
+        "line2": "Apt 11",
+        "city": "Toronto",
+        "provinceOrState": "ON",
+        "postalOrZip": "M5G 1J6",
+        "country": "CA"
+      },
+      "deliveryPreferences": {
+        "timeWindow": {
+          "start": "2026-02-26T19:00:00-05:00",
+          "end": "2026-02-26T21:00:00-05:00"
+        },
+        "notes": "Call on arrival; parking is limited.",
+        "petsPresent": false,
+        "callOnArrival": true,
+        "dropoffType": "hand_to_recipient",
+        "signatureRequired": false,
+        "accessInstructions": "Use side entrance."
+      }
+    },
+    {
+      "id": 2014,
+      "addressId": "addr_2014",
+      "customerId": "cus_1007",
+      "label": "Sister",
+      "isDefault": false,
+      "recipientName": "Ava Wilson",
+      "phone": "+1-416-555-4444",
+      "updatedAt": "2026-02-23T20:45:00-05:00",
+      "address": {
+        "line1": "10 Spadina Ave",
+        "line2": "Unit 905",
+        "city": "Toronto",
+        "provinceOrState": "ON",
+        "postalOrZip": "M5V 2J5",
+        "country": "CA"
+      },
+      "deliveryPreferences": {
+        "timeWindow": {
+          "start": "2026-02-28T11:00:00-05:00",
+          "end": "2026-02-28T13:00:00-05:00"
+        },
+        "notes": "Leave with concierge if unavailable.",
+        "petsPresent": true,
+        "petNotes": "One friendly dog.",
+        "callOnArrival": false,
+        "dropoffType": "concierge",
+        "signatureRequired": false,
+        "accessInstructions": "Concierge desk open daytime."
+      }
+    },
+    {
+      "id": 2015,
+      "addressId": "addr_2015",
+      "customerId": "cus_1008",
+      "label": "Home",
+      "isDefault": true,
+      "recipientName": "Aiden Martin",
+      "phone": "+1-416-555-1008",
+      "updatedAt": "2026-02-23T20:45:00-05:00",
+      "address": {
+        "line1": "5000 Yonge St",
+        "line2": "Unit 2402",
+        "city": "Toronto",
+        "provinceOrState": "ON",
+        "postalOrZip": "M2N 7E9",
+        "country": "CA"
+      },
+      "deliveryPreferences": {
+        "timeWindow": {
+          "start": "2026-02-27T18:00:00-05:00",
+          "end": "2026-02-27T21:00:00-05:00"
+        },
+        "notes": "Please use parcel locker if available.",
+        "petsPresent": false,
+        "callOnArrival": false,
+        "dropoffType": "parcel_locker",
+        "signatureRequired": false,
+        "accessInstructions": "Parcel locker in lobby."
+      }
+    },
+    {
+      "id": 2016,
+      "addressId": "addr_2016",
+      "customerId": "cus_1008",
+      "label": "Work",
+      "isDefault": false,
+      "recipientName": "Aiden Martin",
+      "phone": "+1-416-555-1008",
+      "updatedAt": "2026-02-23T20:45:00-05:00",
+      "address": {
+        "line1": "401 Richmond St W",
+        "line2": "Suite 302",
+        "city": "Toronto",
+        "provinceOrState": "ON",
+        "postalOrZip": "M5V 3A8",
+        "country": "CA"
+      },
+      "deliveryPreferences": {
+        "timeWindow": {
+          "start": "2026-02-28T10:00:00-05:00",
+          "end": "2026-02-28T16:00:00-05:00"
+        },
+        "notes": "Deliver to front desk.",
+        "petsPresent": false,
+        "callOnArrival": false,
+        "dropoffType": "reception",
+        "signatureRequired": true,
+        "accessInstructions": "Front desk accepts deliveries."
+      }
+    },
+    {
+      "id": 2017,
+      "addressId": "addr_2017",
+      "customerId": "cus_1009",
+      "label": "Home",
+      "isDefault": true,
+      "recipientName": "Emma Davis",
+      "phone": "+1-416-555-1009",
+      "updatedAt": "2026-02-23T20:45:00-05:00",
+      "address": {
+        "line1": "20 Wellington St E",
+        "line2": "Unit 606",
+        "city": "Toronto",
+        "provinceOrState": "ON",
+        "postalOrZip": "M5E 1C5",
+        "country": "CA"
+      },
+      "deliveryPreferences": {
+        "timeWindow": {
+          "start": "2026-02-26T18:30:00-05:00",
+          "end": "2026-02-26T20:30:00-05:00"
+        },
+        "notes": "Do not ring bell after 9pm.",
+        "petsPresent": true,
+        "petNotes": "Two cats; keep door closed.",
+        "callOnArrival": true,
+        "dropoffType": "leave_at_door",
+        "signatureRequired": false,
+        "accessInstructions": "Use intercom: 606."
+      }
+    },
+    {
+      "id": 2018,
+      "addressId": "addr_2018",
+      "customerId": "cus_1009",
+      "label": "Partner",
+      "isDefault": false,
+      "recipientName": "Jack Miller",
+      "phone": "+1-416-555-5555",
+      "updatedAt": "2026-02-23T20:45:00-05:00",
+      "address": {
+        "line1": "300 Bathurst St",
+        "line2": "Unit 2",
+        "city": "Toronto",
+        "provinceOrState": "ON",
+        "postalOrZip": "M5T 2S4",
+        "country": "CA"
+      },
+      "deliveryPreferences": {
+        "timeWindow": {
+          "start": "2026-02-27T11:00:00-05:00",
+          "end": "2026-02-27T13:30:00-05:00"
+        },
+        "notes": "Hand to recipient only.",
+        "petsPresent": false,
+        "callOnArrival": true,
+        "dropoffType": "hand_to_recipient",
+        "signatureRequired": true,
+        "accessInstructions": "Side door; black mailbox."
+      }
+    },
+    {
+      "id": 2019,
+      "addressId": "addr_2019",
+      "customerId": "cus_1010",
+      "label": "Home",
+      "isDefault": true,
+      "recipientName": "Lucas Johnson",
+      "phone": "+1-416-555-1010",
+      "updatedAt": "2026-02-23T20:45:00-05:00",
+      "address": {
+        "line1": "1200 Sheppard Ave E",
+        "line2": "Unit 1804",
+        "city": "Toronto",
+        "provinceOrState": "ON",
+        "postalOrZip": "M2K 2S5",
+        "country": "CA"
+      },
+      "deliveryPreferences": {
+        "timeWindow": {
+          "start": "2026-02-26T17:30:00-05:00",
+          "end": "2026-02-26T19:30:00-05:00"
+        },
+        "notes": "Leave package in parcel room.",
+        "petsPresent": false,
+        "callOnArrival": false,
+        "dropoffType": "parcel_room",
+        "signatureRequired": false,
+        "accessInstructions": "Parcel room code: 1357."
+      }
+    },
+    {
+      "id": 2020,
+      "addressId": "addr_2020",
+      "customerId": "cus_1010",
+      "label": "Work",
+      "isDefault": false,
+      "recipientName": "Lucas Johnson",
+      "phone": "+1-416-555-1010",
+      "updatedAt": "2026-02-23T20:45:00-05:00",
+      "address": {
+        "line1": "123 Queen St W",
+        "line2": "Suite 800",
+        "city": "Toronto",
+        "provinceOrState": "ON",
+        "postalOrZip": "M5H 2M9",
+        "country": "CA"
+      },
+      "deliveryPreferences": {
+        "timeWindow": {
+          "start": "2026-02-27T09:30:00-05:00",
+          "end": "2026-02-27T15:30:00-05:00"
+        },
+        "notes": "Deliver to shipping/receiving.",
+        "petsPresent": false,
+        "callOnArrival": false,
+        "dropoffType": "mailroom",
+        "signatureRequired": true,
+        "accessInstructions": "Use loading dock on Armoury St."
+      }
+    }
+  ],
+  "customers": [
+    {
+      "id": 1001,
+      "customerId": "cus_1001",
+      "firstName": "Asha",
+      "lastName": "Khan",
+      "email": "asha.khan.1001@example.com",
+      "phone": "+1-416-555-1001",
+      "preferredContactMethod": "sms",
+      "createdAt": "2026-02-23T20:45:00-05:00"
+    },
+    {
+      "id": 1002,
+      "customerId": "cus_1002",
+      "firstName": "Noah",
+      "lastName": "Patel",
+      "email": "noah.patel.1002@example.com",
+      "phone": "+1-416-555-1002",
+      "preferredContactMethod": "email",
+      "createdAt": "2026-02-23T20:45:00-05:00"
+    },
+    {
+      "id": 1003,
+      "customerId": "cus_1003",
+      "firstName": "Mia",
+      "lastName": "Chen",
+      "email": "mia.chen.1003@example.com",
+      "phone": "+1-416-555-1003",
+      "preferredContactMethod": "sms",
+      "createdAt": "2026-02-23T20:45:00-05:00"
+    },
+    {
+      "id": 1004,
+      "customerId": "cus_1004",
+      "firstName": "Ethan",
+      "lastName": "Singh",
+      "email": "ethan.singh.1004@example.com",
+      "phone": "+1-416-555-1004",
+      "preferredContactMethod": "phone",
+      "createdAt": "2026-02-23T20:45:00-05:00"
+    },
+    {
+      "id": 1005,
+      "customerId": "cus_1005",
+      "firstName": "Sophia",
+      "lastName": "Brown",
+      "email": "sophia.brown.1005@example.com",
+      "phone": "+1-416-555-1005",
+      "preferredContactMethod": "email",
+      "createdAt": "2026-02-23T20:45:00-05:00"
+    },
+    {
+      "id": 1006,
+      "customerId": "cus_1006",
+      "firstName": "Liam",
+      "lastName": "Garcia",
+      "email": "liam.garcia.1006@example.com",
+      "phone": "+1-416-555-1006",
+      "preferredContactMethod": "sms",
+      "createdAt": "2026-02-23T20:45:00-05:00"
+    },
+    {
+      "id": 1007,
+      "customerId": "cus_1007",
+      "firstName": "Olivia",
+      "lastName": "Wilson",
+      "email": "olivia.wilson.1007@example.com",
+      "phone": "+1-416-555-1007",
+      "preferredContactMethod": "email",
+      "createdAt": "2026-02-23T20:45:00-05:00"
+    },
+    {
+      "id": 1008,
+      "customerId": "cus_1008",
+      "firstName": "Aiden",
+      "lastName": "Martin",
+      "email": "aiden.martin.1008@example.com",
+      "phone": "+1-416-555-1008",
+      "preferredContactMethod": "sms",
+      "createdAt": "2026-02-23T20:45:00-05:00"
+    },
+    {
+      "id": 1009,
+      "customerId": "cus_1009",
+      "firstName": "Emma",
+      "lastName": "Davis",
+      "email": "emma.davis.1009@example.com",
+      "phone": "+1-416-555-1009",
+      "preferredContactMethod": "phone",
+      "createdAt": "2026-02-23T20:45:00-05:00"
+    },
+    {
+      "id": 1010,
+      "customerId": "cus_1010",
+      "firstName": "Lucas",
+      "lastName": "Johnson",
+      "email": "lucas.johnson.1010@example.com",
+      "phone": "+1-416-555-1010",
+      "preferredContactMethod": "email",
+      "createdAt": "2026-02-23T20:45:00-05:00"
+    }
+  ]
+}

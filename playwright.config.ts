@@ -22,7 +22,12 @@ function requireEnv(name: string): string {
  */
 export default defineConfig({
   testDir: './tests',
-  testMatch: '**/*.ts',
+  testMatch: '**/*spec.ts',
+  testIgnore: [
+    '**/apihelpers/**',
+    '**/apiHelpers/**',
+    '**/helpers/**',
+  ],
   /* Run tests in files in parallel */
   fullyParallel: true,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
@@ -37,9 +42,9 @@ export default defineConfig({
   use: {
     /* Base URL to use in actions like `await page.goto('')`. */
     // baseURL: 'http://localhost:3000',
-  baseURL: requireEnv('RESTJSON_BASE_URL'),
+  baseURL: process.env.RESTJSON_BASE_URL,
   extraHTTPHeaders: {
-    Authorization: `Bearer ${requireEnv('RESTJSON_TOKEN')}`,
+    Authorization: `Bearer ${process.env.RESTJSON_TOKEN}`,
     'Content-Type': 'application/json',   
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
@@ -49,7 +54,15 @@ export default defineConfig({
   /* Configure projects for major browsers */
   projects: [
     
-    { name: 'api' },
+    {name: 'API Tests',   // must match your --project value
+      use: {
+        baseURL: process.env.RESTJSON_BASE_URL,   // <-- IMPORTANT: set it here too
+        extraHTTPHeaders: {
+          Authorization: `Bearer ${process.env.RESTJSON_TOKEN}`,
+          'Content-Type': 'application/json',
+        },
+      },
+    },
     // {
     //   name: 'chromium',
     //   use: { ...devices['Desktop Chrome'] },
